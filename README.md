@@ -18,8 +18,8 @@ Actualmente enfocado en **automatización de procesos, integraciones vía APIs/w
 
 ### 🚀 Proyectos Destacados
 
-- **[fin-backend](https://github.com/yanccv/fin-backend):** API backend para la plataforma *Fondo Interactivo de Negocios (finai)* — arquitectura de servicios, lógica de negocio y persistencia de datos.
-- **[fin-frontend](https://github.com/yanccv/fin-frontend):** Aplicación frontend web para *Fondo Interactivo de Negocios (finai)* construida con enfoque en rendimiento y renderizado moderno (Angular SSR).
+- **[fin-backend](https://github.com/yanccv/fin-backend):** API backend para la plataforma *Fondo Interactivo de Negocios* — arquitectura de servicios, lógica de negocio y persistencia de datos.
+- **[fin-frontend](https://github.com/yanccv/fin-frontend):** Aplicación frontend web para *Fondo Interactivo de Negocios* construida con enfoque en rendimiento y renderizado moderno (Angular SSR).
 - **[microservicios](https://github.com/yanccv/microservicios):** Arquitectura de microservicios desacoplados orientada a integraciones, procesamiento y escalabilidad de sistemas.
 - **[especializacion-medica](https://github.com/yanccv/especializacion-medica):** Plataforma digital para gestión de consultorio con especialización médica.
 - **[cofainti](https://github.com/yanccv/cofainti):** App Android para la gestión de un restaurante y tienda.
